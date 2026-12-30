@@ -1,0 +1,26 @@
+Third-party notices — 字间 / Zijian Audio Lab
+
+1. mandarin-1.bin … mandarin-4.bin contain a losslessly repackaged copy of
+   vosk-model-small-cn-0.22, supplied by the Vosk / Alpha Cephei project.
+   Upstream model index and license entry: https://alphacephei.com/vosk/models
+   Original archive: https://alphacephei.com/vosk/models/vosk-model-small-cn-0.22.zip
+   License: Apache License 2.0 (Apache-2.0.txt). Upstream model README is
+   retained in the archive. The weights and graph were not retrained or edited.
+   Only the directory name, archive format and split into four files changed.
+
+2. recognizer.wasm and recognizer.worker.js originate from
+   @lichess-org/vosk-browser 0.0.3, a fork of vosk-browser by Ciaran O'Reilly.
+   Project: https://github.com/lichess-org/vosk-browser
+   Published package: https://www.npmjs.com/package/@lichess-org/vosk-browser
+   License: Apache License 2.0 (Apache-2.0.txt).
+   Built with the Vosk API (https://github.com/alphacep/vosk-api) and Kaldi
+   (https://github.com/kaldi-asr/kaldi). The WebAssembly binary is unchanged.
+   The worker is modified to assemble the four model parts from the same site
+   and to avoid serializing audio samples for debug logging. Do not distribute
+   it as an unmodified upstream worker. No affiliation or endorsement implied.
+
+3. The two short demo recordings are synthetic readings of the original
+   three-character sample “你们好”, made with eSpeak NG 1.52.0. Voice, rate,
+   and pauses differ. They contain no third-party recordings. eSpeak NG is
+   used only as a development tool; its program and voice dictionaries are
+   not shipped. https://github.com/espeak-ng/espeak-ng
