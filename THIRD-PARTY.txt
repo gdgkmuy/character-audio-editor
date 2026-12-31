@@ -24,3 +24,14 @@ Third-party notices — 字间 / Zijian Audio Lab
    and pauses differ. They contain no third-party recordings. eSpeak NG is
    used only as a development tool; its program and voice dictionaries are
    not shipped. https://github.com/espeak-ng/espeak-ng
+
+4. The site's distribution does NOT contain ffmpeg-core.js, ffmpeg-core.wasm,
+   or copies of their compiled contents. For certain codecs, the end user's
+   browser fetches the fixed, upstream-published @ffmpeg/core 0.12.10 npm
+   package directly from https://registry.npmjs.org/@ffmpeg/core/-/core-0.12.10.tgz .
+   The upstream package declares GPL-2.0-or-later. Please consult the official
+   package and its licenses before independently redistributing its binaries.
+   The package integrity is verified against the published npm SHA-512;
+   the extracted UMD JS and WASM are also individually SHA-256 verified.
+   Official project: https://github.com/ffmpegwasm/ffmpeg.wasm
+   FFmpeg licensing: https://ffmpeg.org/legal.html
